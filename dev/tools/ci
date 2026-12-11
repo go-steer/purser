@@ -59,6 +59,7 @@ STEPS=(
   # The seam the unit suite cannot reach: the example's two binaries
   # talking to each other over real sockets, under both mTLS profiles.
   "smoke     dev/tools/smoke"
+  "licenses  dev/tools/verify-licenses"
   "vuln      dev/tools/verify-vuln"
 )
 

@@ -51,6 +51,7 @@ dev/ci/presubmits/verify-go-format  # gofmt + goimports (fix: dev/tools/fix-go-f
 dev/ci/presubmits/verify-mod-tidy   # go.mod/go.sum are tidy
 dev/ci/presubmits/verify-apidiff    # exported-API diff vs the last release tag
 dev/ci/presubmits/verify-coverage   # per-package floors (dev/coverage-floors.txt)
+dev/ci/presubmits/verify-licenses   # permissive-only dependency licenses (go-licenses)
 dev/ci/presubmits/verify-vuln       # govulncheck
 ```
 
