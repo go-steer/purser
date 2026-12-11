@@ -36,6 +36,7 @@ dev/
 │   ├── verify-mod-tidy    # `go mod tidy` clean check
 │   ├── verify-apidiff     # exported-API diff vs the last release tag
 │   ├── test-unit          # go test -race -coverprofile
+│   ├── verify-licenses    # go-licenses permissive-only dependency check
 │   ├── verify-vuln        # govulncheck ./...
 │   ├── add-license-headers # bulk-applier for the Apache 2.0 header
 │   ├── common.sh          # shared bash helpers (ensure_tool, run_step)
@@ -48,6 +49,7 @@ dev/
         ├── lint-go
         ├── verify-mod-tidy
         ├── verify-apidiff
+        ├── verify-licenses
         ├── verify-vuln
         └── test-unit
 ```
@@ -134,6 +136,7 @@ and run `dev/tools/lint-go` to confirm they still agree.
 | golangci-lint | v2.12.1    | `dev/tools/lint-go` (`GOLANGCI_LINT_VERSION`)              |
 | apidiff       | pinned     | `dev/tools/verify-apidiff` (`APIDIFF_VERSION`)             |
 | goimports     | latest     | `dev/tools/fix-go-format`, `dev/tools/verify-go-format`    |
+| go-licenses   | v2.0.1     | `dev/tools/verify-licenses` (`GO_LICENSES_VERSION`)        |
 | govulncheck   | latest     | `dev/tools/verify-vuln`                                    |
 
 `apidiff` is pinned to a pseudo-version because `golang.org/x/exp` carries no

@@ -12,7 +12,11 @@ in [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
 ## [Unreleased]
 
-*Nothing yet.*
+### Changed
+- Bumped `github.com/go-jose/go-jose/v4` to `v4.1.6` (addressing `GO-2026-6810`,
+  `GO-2026-6812`, `GO-2026-6813`) and pinned `toolchain go1.26.12` in `go.mod`
+  (addressing `GO-2026-7049`, `GO-2026-7051`, `GO-2026-7052`, retaining the
+  `go 1.26.10` floor for downstream importers).
 
 ## [0.5.0] - 2026-10-31
 
